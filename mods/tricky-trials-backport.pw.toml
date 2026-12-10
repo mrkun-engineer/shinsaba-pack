@@ -1,0 +1,13 @@
+name = "Tricky Trials Backport"
+filename = "trickytrialsbackport-forge-2026.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b43539fbfb2fb250d69de6d41d40f0f4e550267f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7721538
+project-id = 1479470

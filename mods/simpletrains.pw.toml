@@ -1,0 +1,13 @@
+name = "SimpleTrains"
+filename = "SimpleTrains-Forge-1.20.1-0.8.0-beta.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d24ac41572357c06e560817097e041d66958d563"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9883268
+project-id = 1709452
