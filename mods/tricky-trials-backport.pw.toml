@@ -3,11 +3,11 @@ filename = "trickytrialsbackport-forge-2026.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "b43539fbfb2fb250d69de6d41d40f0f4e550267f"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/lgEtxZFL/versions/uMHYcT2B/trickytrialsbackport-forge-2026.1.jar"
+hash-format = "sha512"
+hash = "4bb9c75390a6e32426e8bfce9e2a5f5bce83b20c6783a39990668a4c5bd8f654260f943e117a644e60e330e90adb22989e78c9afebd48f9eea5facdbcb7cf71e"
 
 [update]
-[update.curseforge]
-file-id = 7721538
-project-id = 1479470
+[update.modrinth]
+mod-id = "lgEtxZFL"
+version = "uMHYcT2B"

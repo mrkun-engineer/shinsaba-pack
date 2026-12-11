@@ -6,6 +6,11 @@ hash = "5922845f6c9bb57548eca500857ebd2268bffe3799373b7306c2bdfb706d5f95"
 metafile = true
 
 [[files]]
+file = "mods/backport-copper-age.pw.toml"
+hash = "2e9bafee8ded606cbdb755f0050ef5409681c1961c6ca1963dd9ca252967d77d"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "92eef137f9ea740673053ec3604ddf3ed197f22fdf5e5da35c8364f88ad31650"
 metafile = true
@@ -23,11 +28,6 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "903352ffbd84d4b95fed905893f4715d9c3f88ec9fff6fb06f6e359e0b839dc3"
-metafile = true
-
-[[files]]
-file = "mods/copper-age-backport.pw.toml"
-hash = "ad1dfe20bc0d813f1808558a60eb3688e2011b9fd43209d092f4784145a3e131"
 metafile = true
 
 [[files]]
@@ -157,7 +157,7 @@ metafile = true
 
 [[files]]
 file = "mods/sherdsapi.pw.toml"
-hash = "e8b27a9b9ee8a2eecbafddb34bf29b98f085b2613d9d6ebad465446d2ecc71a4"
+hash = "f463069d75027f21fdf987374a255bc266a10c5e9b8458820c9f34093dd921b4"
 metafile = true
 
 [[files]]
@@ -227,12 +227,12 @@ metafile = true
 
 [[files]]
 file = "mods/tricky-trials-backport.pw.toml"
-hash = "103b502bb7961eccb13310bb15c3f62431b61d90412eb700fa394dcc0339f097"
+hash = "db29f81ddadd9e5ffa7b2de7986cb676dcd2fadb8c49fc8f5b6d6049fe78e608"
 metafile = true
 
 [[files]]
 file = "mods/trimmed.pw.toml"
-hash = "95383fe3ba922e628d0c7d2118825d9da1db8aa37991f3ba94d9a2254bdfc32c"
+hash = "346e47ae8ce4d0a6b2392a863cc577a442024fb99aa65893ced9caa614aad9ee"
 metafile = true
 
 [[files]]

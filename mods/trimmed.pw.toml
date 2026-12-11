@@ -3,11 +3,11 @@ filename = "trimmed-forge-1.20.1-2.1.4-all.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "41a2373a373a1eda8e5a740f47cf4967256ddc4a"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/q8k4zHw5/versions/CVoDl2Jp/trimmed-forge-1.20.1-2.1.4-all.jar"
+hash-format = "sha512"
+hash = "cb91d4e1b2f60233dad7a0b0e8b4b52cc44e64f102153796aa8c8769f5eda271a10be70ecc955c6a5fca0a817dcef08d918ec9ca4388bb28486369560a0272ae"
 
 [update]
-[update.curseforge]
-file-id = 4845938
-project-id = 857036
+[update.modrinth]
+mod-id = "q8k4zHw5"
+version = "CVoDl2Jp"

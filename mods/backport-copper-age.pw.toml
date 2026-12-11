@@ -1,0 +1,13 @@
+name = "Copper Age Backport"
+filename = "copperagebackport-forge-1.20.1-0.1.5.1-pre.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/a1llHwl4/versions/3dHAZG6E/copperagebackport-forge-1.20.1-0.1.5.1-pre.jar"
+hash-format = "sha512"
+hash = "3735a7717a24ebe2a6b079aa9fd196b960a099d19ef92a20e5ec8cac75e9bfb9bb878116c0abd4f490679e6e0d667b2709860d064dee55e8ea8beaaf16916fcf"
+
+[update]
+[update.modrinth]
+mod-id = "a1llHwl4"
+version = "3dHAZG6E"

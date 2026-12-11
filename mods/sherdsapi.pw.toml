@@ -1,13 +1,13 @@
-name = "Sherds API (NeoForge/Fabric/Quilt)"
+name = "Sherds API"
 filename = "sherdsapi-neoforge-1.20.1-4.0.4.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "48a8f719763f11ecc1d553891f1adc778644c277"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/nOUYhAZV/versions/7bjHviJn/sherdsapi-neoforge-1.20.1-4.0.4.jar"
+hash-format = "sha512"
+hash = "0bbebe4b4c6ada938332f1df3772a2d06d0cc1e931d82cb6e383c66cb2f6eb31eb0f4db6581eb7b2d1b55480af47d031f2faaf8ba22400cda1ea5dd13cadbe51"
 
 [update]
-[update.curseforge]
-file-id = 4931972
-project-id = 847583
+[update.modrinth]
+mod-id = "nOUYhAZV"
+version = "7bjHviJn"
