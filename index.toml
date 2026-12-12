@@ -41,6 +41,11 @@ hash = "88325807c01b522a76d686f39c442da99b73a90ae3ec9b5434fea5f79baa4d49"
 metafile = true
 
 [[files]]
+file = "mods/delightful.pw.toml"
+hash = "62036383b574be8e271fb98cdd17aef1253542b694c5fee3805458b924db62b3"
+metafile = true
+
+[[files]]
 file = "mods/domum-ornamentum.pw.toml"
 hash = "09d1ec8d202d90e6146086e107aefcd892f17fc3a4d98311c8b5e54845da4ef7"
 metafile = true
@@ -53,6 +58,16 @@ metafile = true
 [[files]]
 file = "mods/dungeons-and-taverns.pw.toml"
 hash = "a6af059766ea70358690d048898d19e493108e2e06a97542fac696fd5e03589a"
+metafile = true
+
+[[files]]
+file = "mods/embeddium.pw.toml"
+hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "0b1fe390c21461432aa4fbd4a7f861b6d7c9c53d5f1797aec3b6ed31c9c58472"
 metafile = true
 
 [[files]]
@@ -171,6 +186,11 @@ hash = "f463069d75027f21fdf987374a255bc266a10c5e9b8458820c9f34093dd921b4"
 metafile = true
 
 [[files]]
+file = "mods/simple-backups.pw.toml"
+hash = "18c304a838605e5142389c641db248671131ec25d73d08e3835ea9f6f634632f"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "05c5ebbf01518b99f390154362f404049e19d9306ebee2a564b202129a3519fe"
 metafile = true
@@ -243,6 +263,11 @@ metafile = true
 [[files]]
 file = "mods/trimmed.pw.toml"
 hash = "346e47ae8ce4d0a6b2392a863cc577a442024fb99aa65893ced9caa614aad9ee"
+metafile = true
+
+[[files]]
+file = "mods/twilight-delight.pw.toml"
+hash = "c7a1ea4839b7d19e644343c23f6ec099b6e8edc7f3f1a88d6d9cfefd6e72631b"
 metafile = true
 
 [[files]]
